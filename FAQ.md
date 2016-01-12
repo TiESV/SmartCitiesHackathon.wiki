@@ -24,3 +24,15 @@ A5: Correct, ParkingSpot and ParkingLot are pre-loaded data set and can only be 
 **- For a parking lot, how many spots are currently vacant**
 
 A6: Yes, once the simulation is started you will get notified on available parking spots.
+
+**Q7: We were considering to build a City parking app, where User can see all parking lots near to his destination; and the operator based on his dashboard of pending Parking slots, and enabled by analytics, will give new rates every hour for his parking lot. Currently defined ParkingLotOption actor is actually giving  control to the Car owner; we wanted to have Car owner just select his destination area; so that SmartCity Parking Operator can maximize revenue of his slot by dynamic rates - and parking becomes a marketplace function for that area. This also let Car owner get benefit on which Slot is available at lowest rate; thereby minimizing both  - cost and time.**
+
+A7: Displaying nearest parking lots based on Driver’s location can be done by simple query to ParkingLot Model which contains location; As a developer you can do the distance algorithm and show nearest lots.
+The driver will be able to access all parking lot information that is available and decide where to park based on the price, distance, etc. However, this driver decision is an algorithm simulated by the program, it is not controlled by the hackathon participants; 
+As a hackathon participant, you will assume the role of the parking operator, and you can decide the daily price (among other things) in order to maximize your revenue.
+Although you will not be allowed to change price within the same day, you can offer a special reservation price which you make dynamic any time. 
+The developer's guide, which will be published on Monday will give you more information on how to perform such controls.
+
+
+
+
