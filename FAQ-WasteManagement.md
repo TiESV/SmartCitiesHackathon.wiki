@@ -73,3 +73,23 @@ A14. Yes, we have de scoped vigilante behavior. This is now removed from documen
 **Q15.   It seems we can reset simulation and reset database during the Hackathon period as many times. This would help us to tweak the code to get maximum value; and on the final day, you would run the same code to see the actual results. Please confirm the understanding.**
 
 A15. Yes, you can stop/start simulation and reset database any number of times. Please refer to appropriate queries in the documentation section.
+
+**Q16. Can the route be provided to each truck more than once a day. or is it only once a day before 10:00 am?**
+
+A16. Route can be set any number of times, but it will only be applied at 10:00. For example, if you set / change route at after 10:00AM it will be applied the next day after 10:00AM
+
+**Q17. Shall we assume that the uncollected garbage at Trash bins and at Dump sites will carry forward to the next day and it will not be removed/changed.** 
+
+A17. Yes, Trash accumulates in the bin if not removed/ changed.
+ 
+**Q18. Can we assume that truck will have intelligence that if garbage site has more waste that the remaining capacity of the truck; it will automatically fill to maximum and also reduce the Trash Volume at the Garbage Site based on the Trash collected.**
+
+A18. If the site has more volume than what Truck can collect then the truck will collect up to its maximum capacity, then goes to waste disposal base empty at disposal site and return back to same location to pickup remaining. It can repeat multiple times if needed.
+
+**Q19. This question maybe invalid if we can set only route per truck per day; but if not, then the question is : Would it be allowed to set only 3 or 4 stops  - and then trucks can return to some designated location.**
+
+A19. True. Route is set only at 10:00AM. It is possible for truck to return to the landfill location even though it might not be completely full. You can do this by specifying waste management as the destination.
+
+**Q20. We assume that it is fine to go negative (device instrumentation) on revenue balance when App starts; and it will recover based on garbage collected. Or is it necessary that we need to check how much money is in account and only then we need to instrument the devices - so that balance is never negative.**
+
+A20. For instrumentation, if you do not have available funds then instrumentation will not be possible. You can incur negative balance if you provide cash incentives etc
