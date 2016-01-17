@@ -93,3 +93,11 @@ A19. True. Route is set only at 10:00AM. It is possible for truck to return to t
 **Q20. We assume that it is fine to go negative (device instrumentation) on revenue balance when App starts; and it will recover based on garbage collected. Or is it necessary that we need to check how much money is in account and only then we need to instrument the devices - so that balance is never negative.**
 
 A20. For instrumentation, if you do not have available funds then instrumentation will not be possible. You can incur negative balance if you provide cash incentives etc
+
+**Q11: Can "Waste mgmt company" "Create instances" of pre-defined Actors or Update data of existing Actors - or is this mostly FETCH information and all "Developers" will play with the same sample data. Example: I assume that Residents, Pedestrians, Trashbins, StreetBlocks, are all master data pre-filled in the system - and this cannot be changed/added.**
+
+A21. All Actors will be pre-loaded with same data sets for all developers working on SmartWasteMgmt. Each developer will have their own private instances to write their waste management app, with the capability to reset (reload) the dataset at any given point of time using predefined Start/Stop Simulation TQL Queries. Developers can only Query (FETCH-Only) or WAIT on a web socket to receive updates to various Actor’s attributes. Updates to the attributes if required will be made available through predefined queries. For example: calling the query: <Atomiton.TqlInterface.InstrumentTrashBin/> may automatically update attribute: HasRF boolean attribute and start tracking volume level of the garbage.
+
+**Q22: Would it be possible to get a IOT simulator that provides information if trash can is full, 50% filled or empty?**
+
+A22: Yes, you can instrument RF sensor and get notifications on percent filled. Once the data is reset and simulation started the volumes are randomly adjusted and notified.
