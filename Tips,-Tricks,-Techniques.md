@@ -20,7 +20,7 @@
 * Please send your questions to tie-sc-support@googlegroups.com. We will respond in a timely matter.
 
 ***
-Jan 13th
+**Jan 13th**
 
 Using queries
 
@@ -44,7 +44,7 @@ If you are running waste management or water management, you can reset simulatio
 If you are running parking, you cannot stop or reset the simulation yourself because other developers are sharing the instance with you. We will reset the simulation for you on demand. Just send email to support requesting reset of simulation.
 
 ***
-Jan 14th
+**Jan 14th**
 
 Do I need to create an UI application?
 The simple answer is “yes”. An UI app is not required but strongly recommended.
@@ -70,7 +70,7 @@ Operator: what information or tools will help operator manage his/her daily busi
 Every team is different and has different strengths. Optimally allocate your time for the best results, but also remember to have the most fun out of it!    
 
 ***
-Jan 15th
+**Jan 15th**
 
 Why can’t I query and get the street dumping sites?
 
